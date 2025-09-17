@@ -1,0 +1,123 @@
+.add-book-form-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    border: 1px solid rgba(55, 65, 81, 0.3);
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25), 0 8px 15px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(135deg, #1F2937, #273044);
+    animation: fadeIn 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+}
+
+.add-book-form-container h2 {
+    text-align: center;
+    color: #F9FAFB;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #14B8A6;
+}
+
+.add-book-form .form-group {
+    margin-bottom: 20px;
+}
+
+.add-book-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #F9FAFB;
+    font-weight: 600;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.add-book-form input[type="text"],
+.add-book-form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #111827, #1F2937);
+    color: #F9FAFB;
+    transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-book-form textarea {
+    resize: vertical;
+    min-height: 100px; /* Slightly increased min-height */
+}
+
+.add-book-form input[type="text"]:focus,
+.add-book-form textarea:focus {
+    border-color: #14B8A6;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.25), inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    transform: scale(1.01);
+    background: linear-gradient(135deg, #1F2937, #273044);
+}
+
+.add-book-form .submit-btn {
+    display: block;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #14B8A6, #0f9488);
+    color: #111827;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: 0 6px 20px rgba(20, 184, 166, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 1rem;
+}
+
+.add-book-form .submit-btn:hover {
+    background: linear-gradient(135deg, #0f9488, #0d9488);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(20, 184, 166, 0.4), 0 0 25px rgba(20, 184, 166, 0.3);
+}
+
+/* Animation Keyframes */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Form container glow effect */
+.add-book-form-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(20, 184, 166, 0.05), transparent);
+    border-radius: 16px;
+    z-index: -1;
+    animation: subtleGlow 4s ease-in-out infinite;
+}
+
+@keyframes subtleGlow {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 0.8; }
+}

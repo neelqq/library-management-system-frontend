@@ -1,0 +1,166 @@
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #111827;
+    min-height: 100vh;
+}
+
+.add-user-form {
+    background: linear-gradient(135deg, #1F2937, #273044);
+    padding: 2.5rem 3rem;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25), 0 8px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid rgba(55, 65, 81, 0.3);
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.add-user-form h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #F9FAFB;
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #14B8A6;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #F9FAFB;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #111827, #1F2937);
+    color: #F9FAFB;
+    transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-group input:focus {
+    border-color: #14B8A6;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.25), inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    outline: none;
+    transform: scale(1.01);
+    background: linear-gradient(135deg, #1F2937, #273044);
+}
+
+.submit-btn, .cancel-btn {
+    width: 100%;
+    padding: 1rem;
+    color: #111827;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #14B8A6, #0f9488);
+    box-shadow: 0 4px 15px rgba(20, 184, 166, 0.3);
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #0f9488, #0d9488);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(20, 184, 166, 0.4), 0 0 20px rgba(20, 184, 166, 0.3);
+}
+
+.cancel-btn {
+    background: linear-gradient(135deg, #6B7280, #4B5563);
+    color: #F9FAFB;
+    box-shadow: 0 4px 15px rgba(107, 114, 128, 0.3);
+}
+
+.cancel-btn:hover {
+    background: linear-gradient(135deg, #4B5563, #374151);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(107, 114, 128, 0.4);
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-message {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1em;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-message.success {
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.15), rgba(20, 184, 166, 0.05));
+    color: #14B8A6;
+    border: 1px solid #14B8A6;
+    box-shadow: 0 4px 15px rgba(20, 184, 166, 0.2);
+}
+
+.form-message.error {
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.15), rgba(239, 68, 68, 0.05));
+    color: #ef4444;
+    border: 1px solid #ef4444;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.2);
+}
+
+/* Animation Keyframes */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Form container glow effect */
+.add-user-form::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(20, 184, 166, 0.05), transparent);
+    border-radius: 16px;
+    z-index: -1;
+    animation: subtleGlow 4s ease-in-out infinite;
+}
+
+@keyframes subtleGlow {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 0.8; }
+}
